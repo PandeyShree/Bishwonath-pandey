@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Biswo Nath Pandey – Mechanical Engineer</title>
 <meta name="description" content="Biswo Nath Pandey, mechanical engineer (Anna University) with 12 years of experience in design, manufacturing and maintenance. Open to new roles.">
-<meta name="theme-color" content="#0a4cc2">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Biswo Nath Pandey – Mechanical Engineer">
 <meta property="og:description" content="12 years across design, manufacturing and maintenance. Portfolio and contact.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%230a4cc2' stroke='%23ffd23f' stroke-width='5'/%3E%3Ctext x='32' y='40' font-family='Arial' font-weight='800' font-size='24' text-anchor='middle' fill='%23ffd23f'%3EBP%3C/text%3E%3C/svg%3E">
-<noscript><style>#pre{display:none!important}.hero h1 em{transform:none!important}</style></noscript>
+<noscript><style>#intro{display:none!important}body.lock{overflow:auto!important}#pre{display:none!important}.hero h1 em{transform:none!important}</style></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Unbounded:wght@600;800;900&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -32,7 +32,8 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .wrap{max-width:1600px;margin:0 auto;padding:0 clamp(20px,5vw,96px)}
 
-/* preloader */
+/* preloader (replaced by the 3D intro) */
+#pre{display:none!important}
 #pre{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:all}
 #pre .half{position:absolute;left:0;right:0;height:50.2%;background:var(--bg2);transition:transform 1s cubic-bezier(.77,0,.18,1) .15s}
 #pre .top{top:0;border-bottom:1px solid var(--acc)}#pre .bot{bottom:0}
@@ -130,10 +131,103 @@ nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3p
 @keyframes cb{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(340deg) rotateY(360deg)}}
 .card{transform-style:preserve-3d;box-shadow:0 18px 0 -10px rgba(0,0,0,.22),0 26px 40px rgba(0,0,0,.25)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important;scroll-behavior:auto!important}}
+
+/* ===== black theme (default) ===== */
+:root[data-theme="black"]{--bg:#000;--bg2:#0b0c10;--ink:#f5f7fb;--mute:#9aa3b5;--line:#1d212b;--acc:#ffc531;--accink:#141000;--c2:#2fe6d6;color-scheme:dark}
+:root[data-theme="black"] body::before{background:radial-gradient(55% 45% at 85% 6%,color-mix(in srgb,var(--c2) 16%,transparent),transparent),radial-gradient(45% 45% at 6% 70%,color-mix(in srgb,var(--acc) 12%,transparent),transparent),#000}
+:root[data-theme="black"] header{background:rgba(0,0,0,.78)}
+:root[data-theme="black"] nav ul a{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.02))}
+:root[data-theme="black"] .tb{border-color:var(--line)}
+img,canvas,svg{image-rendering:auto}
+/* 4K / ultra-wide scaling */
+@media(min-width:3000px){html{font-size:22px}body{font-size:30px}.wrap{max-width:3200px}nav{height:84px}.hero h1{font-size:11rem}}
+@media(min-width:3000px){html{scroll-padding-top:110px}}
+
+/* ===== 3D intro ===== */
+body.lock{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:300;background:#000;color:#fff;overflow:hidden;transition:opacity 1s ease,transform 1.2s cubic-bezier(.7,0,.2,1),visibility 0s 1.2s}
+#intro.out{opacity:0;transform:scale(1.15);pointer-events:none;visibility:hidden}
+#cv3{position:absolute;inset:0;width:100%;height:100%;display:block}
+#intro .tx{position:absolute;left:0;right:0;bottom:0;padding:0 clamp(20px,6vw,120px) clamp(36px,8vh,110px);background:linear-gradient(transparent,rgba(0,0,0,.88) 55%);pointer-events:none}
+#intro .tx>*{pointer-events:auto}
+#intro .eyebrow{font:500 clamp(.8rem,1vw,1.1rem) "IBM Plex Sans",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--acc);margin:0 0 14px}
+#intro h2{font:900 clamp(2rem,6.4vw,7.5rem)/1.02 Unbounded,Archivo,sans-serif;letter-spacing:-.04em;margin:0;max-width:16ch}
+#intro .q,#intro .a{transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1)}
+#intro .a{display:none;opacity:0;transform:translateY(24px)}
+#intro.ans .q{display:none}
+#intro.ans .a{display:block}
+#intro.ans.show .a{opacity:1;transform:none}
+#intro .a h2 em{font-style:normal;background:linear-gradient(100deg,#fff,var(--acc) 55%,var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro .sub{margin:18px 0 0;max-width:60ch;color:#c4ccdb;font-size:clamp(1rem,1.5vw,1.6rem)}
+#intro .go{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;opacity:0;transition:opacity .6s .3s}
+#intro.show .go{opacity:1}
+#intro button{font:600 1rem "IBM Plex Sans",sans-serif;cursor:pointer;padding:15px 30px;border-radius:999px;border:1.5px solid var(--acc);background:var(--acc);color:var(--accink)}
+#intro button.g{background:transparent;color:#fff;border-color:#3a4254}
+#intro .skip2{position:absolute;top:calc(18px + env(safe-area-inset-top,0px));right:20px;z-index:3;padding:9px 18px;font-size:.85rem;background:rgba(0,0,0,.5);color:#fff;border:1px solid #3a4254}
+#intro .hint{position:absolute;top:calc(22px + env(safe-area-inset-top,0px));left:clamp(20px,6vw,120px);font:500 .8rem "IBM Plex Sans",sans-serif;letter-spacing:.2em;color:#8a94a8;text-transform:uppercase}
+
+/* ===== new sections ===== */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--c2));z-index:90}
+.qa{display:grid;grid-template-columns:1fr;gap:clamp(18px,3vw,40px)}
+.qa .q1{font:800 clamp(1.1rem,2vw,2.2rem)/1.2 Archivo,sans-serif;color:var(--mute)}
+.qa .q1 b,.qa .a1 b.l{color:var(--acc);font-family:Unbounded,sans-serif;margin-right:.5em}
+.qa .a1{font:800 clamp(2rem,5.6vw,6.4rem)/1.05 Unbounded,Archivo,sans-serif;letter-spacing:-.035em}
+.qa .a1 em{font-style:normal;color:var(--acc)}
+.qa .a1 b.l{font-size:.4em;vertical-align:middle}
+.who{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,100px);margin-top:clamp(28px,4vw,60px)}
+@media(max-width:860px){.who{grid-template-columns:1fr}}
+.who p{margin:0 0 1.2em;max-width:64ch;color:var(--mute)}.who p strong{color:var(--ink);font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:clamp(12px,1.6vw,24px);margin-top:clamp(32px,4vw,64px)}
+.stat{border:1.5px solid var(--line);background:var(--bg2);padding:22px;border-radius:6px}
+.stat b{display:block;font:900 clamp(2.4rem,4.4vw,4.8rem)/1 Unbounded,sans-serif;color:var(--acc)}
+.stat span{color:var(--mute);font-size:.92rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,1.8vw,28px)}
+.box{border:1.5px solid var(--line);background:var(--bg2);padding:26px;border-radius:6px;transition:border-color .2s,transform .2s}
+.box:hover{border-color:var(--acc);transform:translateY(-4px)}
+.box .ic{width:44px;height:44px;border:1.5px solid var(--acc);border-radius:50%;display:grid;place-items:center;color:var(--acc);font:800 15px Unbounded,sans-serif;margin-bottom:16px}
+.box h3{font-size:1.35rem;font-weight:700;margin-bottom:10px;font-stretch:105%}
+.box p{margin:0;color:var(--mute)}
+.box ul{margin:0;padding-left:1.1em;color:var(--mute)}.box li{margin:4px 0}
+.tl{position:relative;border-left:2px solid var(--line);margin-left:8px;padding-left:clamp(20px,3vw,44px);display:grid;gap:clamp(24px,3vw,44px)}
+.tl article{position:relative}
+.tl article::before{content:"";position:absolute;left:calc(-1*clamp(20px,3vw,44px) - 9px);top:6px;width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px var(--bg),0 0 18px var(--acc)}
+.tl small{color:var(--c2);font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+.tl h3{font-size:clamp(1.4rem,2.4vw,2.4rem);font-weight:750;margin:6px 0 8px;font-stretch:105%}
+.tl p{margin:0;color:var(--mute);max-width:70ch}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,90px);margin-top:clamp(28px,4vw,56px);align-items:start}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+form.cf{display:grid;gap:14px}
+.cf label{display:grid;gap:6px;font-size:.9rem;color:var(--mute)}
+.cf input,.cf textarea,.cf select{font:inherit;color:var(--ink);background:var(--bg2);border:1.5px solid var(--line);border-radius:6px;padding:13px 14px;width:100%}
+.cf textarea{min-height:140px;resize:vertical}
+.cf input:focus,.cf textarea:focus,.cf select:focus{outline:none;border-color:var(--acc)}
+.cf button,.cbtn{font:600 1rem "IBM Plex Sans",sans-serif;cursor:pointer;padding:14px 26px;border-radius:6px;border:1.5px solid var(--acc);background:var(--acc);color:var(--accink);text-decoration:none;display:inline-block}
+.cbtn.g{background:transparent;color:var(--ink)}
+.clist{display:grid;gap:14px}
+.clist .row{border:1.5px solid var(--line);background:var(--bg2);border-radius:6px;padding:18px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.clist .row span{color:var(--mute);font-size:.85rem;display:block}
+.clist .row b{font-weight:500;word-break:break-all}
+#fm{min-height:1.4em;color:var(--c2);font-size:.92rem}
+#up{position:fixed;right:18px;bottom:18px;z-index:80;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--acc);background:var(--bg);color:var(--acc);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s}
+#up.on{opacity:1;pointer-events:auto}
 </style>
 </head>
-<body>
+<body class="lock">
 <a class="skip" href="#about">Skip to content</a>
+<div id="prog"></div>
+
+<div id="intro" role="dialog" aria-label="Introduction">
+  <canvas id="cv3" aria-hidden="true"></canvas>
+  <span class="hint">Move your mouse · drag to feel the 3D</span>
+  <button class="g skip2" id="skipI" type="button">Skip intro</button>
+  <div class="tx">
+    <p class="eyebrow">Portfolio · Mechanical Engineering</p>
+    <div class="q"><h2>Who is Biswo Nath Pandey?</h2></div>
+    <div class="a"><h2>It’s me. <em>Biswo Nath Pandey</em>, Mechanical Engineer.</h2>
+      <p class="sub">12 years across design, manufacturing and maintenance. Anna University graduate. Welcome to my portfolio.</p></div>
+    <div class="go"><button id="enterI" type="button">Enter portfolio →</button><button class="g" id="replayI" type="button">Replay</button></div>
+  </div>
+</div>
 
 <div id="pre" aria-hidden="true">
   <div class="half top"></div><div class="half bot"></div>
@@ -146,8 +240,8 @@ nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3p
 
 <header><div class="wrap"><nav>
   <a class="logo" href="#top"><i>BP</i><span class="ln">Biswo Nath Pandey</span></a>
-  <ul aria-label="Sections"><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
-  <select id="tm" aria-label="Choose theme"><option value="dark">Cobalt</option><option value="light">Daylight</option><option value="midnight">Midnight</option><option value="sunrise">Sunrise</option><option value="forest">Forest</option><option value="violet">Violet</option></select>
+  <ul aria-label="Sections"><li><a href="#who">Who am I</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+  <select id="tm" aria-label="Choose theme"><option value="black">Black</option><option value="dark">Cobalt</option><option value="light">Daylight</option><option value="midnight">Midnight</option><option value="sunrise">Sunrise</option><option value="forest">Forest</option><option value="violet">Violet</option></select>
 </nav></div></header>
 
 <main id="top">
@@ -168,6 +262,35 @@ nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3p
 </div>
 
 <div class="mq" role="img" aria-label="Biswo Nath Pandey, Mechanical Engineer with 12 years of experience and ground-level knowledge"><div id="mqi"></div></div>
+<section id="who"><div class="wrap">
+  <div class="qa">
+    <div class="q1"><b>Q.</b>Who is Biswo Nath Pandey?</div>
+    <div class="a1"><b class="l">A.</b>It’s me. <em>Biswo Nath Pandey</em>, a mechanical engineer.</div>
+  </div>
+  <div class="who">
+    <div>
+      <p><strong>I am Biswo Nath Pandey,</strong> a mechanical engineer with <strong>12 years of experience</strong> in the mechanical field, covering design, manufacturing and maintenance.</p>
+      <p>I studied mechanical engineering at <strong>Anna University</strong>, and over the years I have built strong ground-level knowledge of how equipment is designed, produced, run and kept reliable on the shop floor.</p>
+      <p>I am <strong>open to new roles</strong> and to project work. If you need someone who understands both the drawing and the machine, get in touch.</p>
+    </div>
+    <dl class="tb">
+      <div><dt>Name</dt><dd>Biswo Nath Pandey</dd></div>
+      <div><dt>Profession</dt><dd>Mechanical Engineer</dd></div>
+      <div><dt>Education</dt><dd>Anna University</dd></div>
+      <div><dt>Experience</dt><dd>12 years</dd></div>
+      <div><dt>Fields</dt><dd>Design · Manufacturing · Maintenance</dd></div>
+      <div><dt>Status</dt><dd>Open to new roles</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:mebisho@gmail.com">mebisho@gmail.com</a></dd></div>
+    </dl>
+  </div>
+  <div class="stats">
+    <div class="stat"><b data-n="12">0</b><span>Years of experience</span></div>
+    <div class="stat"><b data-n="3">0</b><span>Core fields: design, manufacturing, maintenance</span></div>
+    <div class="stat"><b data-n="9">0</b><span>Engineering tools and skills</span></div>
+    <div class="stat"><b data-n="6">0</b><span>Practice areas</span></div>
+  </div>
+</div></section>
+
 <section id="about"><div class="wrap two">
   <div><h2>I turn load paths into working parts.</h2><div class="cubewrap" role="img" aria-label="Rotating cube of core practice areas"><div class="cube"><div class="a1">Design</div><div class="a2">Analysis</div><div class="a3">Machining</div><div class="a4">Maintenance</div><div class="a5">Quality</div><div class="a6">Safety</div></div></div></div>
   <div>
@@ -181,6 +304,18 @@ nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3p
       <div><dt>Experience</dt><dd>12 years, mechanical field</dd></div>
       <div><dt>Status</dt><dd>Open to new roles</dd></div>
     </dl>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills and services</h2>
+  <div class="grid3">
+    <div class="box"><div class="ic">01</div><h3>Design</h3><ul><li>3D modelling and assemblies</li><li>2D drawings and GD&amp;T</li><li>SolidWorks, AutoCAD, CATIA</li></ul></div>
+    <div class="box"><div class="ic">02</div><h3>Analysis</h3><ul><li>Stress and weight studies (ANSYS)</li><li>Thermal and fluid calculations</li><li>MATLAB modelling</li></ul></div>
+    <div class="box"><div class="ic">03</div><h3>Manufacturing</h3><ul><li>Process planning and tolerances</li><li>CNC basics and machining</li><li>3D printing and prototyping</li></ul></div>
+    <div class="box"><div class="ic">04</div><h3>Maintenance</h3><ul><li>Preventive and breakdown maintenance</li><li>Troubleshooting and root cause</li><li>Equipment reliability</li></ul></div>
+    <div class="box"><div class="ic">05</div><h3>Quality</h3><ul><li>Inspection sheets and checks</li><li>Dimensional control</li><li>Documentation of decisions</li></ul></div>
+    <div class="box"><div class="ic">06</div><h3>Safety</h3><ul><li>Safe working practice on the shop floor</li><li>Risk-aware design and upkeep</li><li>Clear handover notes</li></ul></div>
   </div>
 </div></section>
 
@@ -203,6 +338,15 @@ nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3p
   </div>
 </div></section>
 
+<section id="experience"><div class="wrap">
+  <h2>12 years, three disciplines</h2>
+  <div class="tl">
+    <article><small>Design</small><h3>From idea to drawing</h3><p>Modelling parts and assemblies in CAD, checking them with simulation and writing drawings that the shop can actually build from.</p></article>
+    <article><small>Manufacturing</small><h3>From drawing to part</h3><p>Planning processes, setting tolerances, working with machining and fabrication, and inspecting the result against the drawing.</p></article>
+    <article><small>Maintenance</small><h3>Keeping it running</h3><p>Preventive maintenance, fault finding and repair of mechanical equipment, so machines stay reliable and downtime stays short.</p></article>
+  </div>
+</div></section>
+
 <section id="education"><div class="wrap">
   <h2>Education and tools</h2>
   <div class="edu">
@@ -216,11 +360,28 @@ nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3p
 <section id="contact" class="contact"><div class="wrap">
   <h2>Have a part to design? Let’s talk.</h2>
   <a class="mail" href="mailto:mebisho@gmail.com"><svg class="mi" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 7l9 6.5L21 7"/></svg>mebisho@gmail.com</a>
+  <div class="cgrid">
+    <form class="cf" id="cf" novalidate>
+      <label>Your name<input id="cn" required autocomplete="name"></label>
+      <label>Your email<input id="ce" type="email" required autocomplete="email"></label>
+      <label>I am contacting you about<select id="ct"><option>A job opportunity</option><option>A design project</option><option>Manufacturing or maintenance work</option><option>Consulting</option><option>Something else</option></select></label>
+      <label>Message<textarea id="cm" required></textarea></label>
+      <button type="submit">Send message</button>
+      <div id="fm" role="status"></div>
+    </form>
+    <div class="clist">
+      <div class="row"><div><span>Email</span><b>mebisho@gmail.com</b></div><div><a class="cbtn" href="mailto:mebisho@gmail.com">Write</a> <button class="cbtn g" id="cp" type="button">Copy</button></div></div>
+      <div class="row"><div><span>Availability</span><b>Open to new roles and projects</b></div></div>
+      <div class="row"><div><span>Profession</span><b>Mechanical Engineer · 12 years</b></div></div>
+    </div>
+  </div>
 </div></section>
 </main>
 
 <footer><div class="wrap"><span>© 2026 Biswo Nath Pandey</span><a href="#top">Back to top ↑</a><span>Mechanical Engineer · Anna University</span></div></footer>
 
+<button id="up" type="button" aria-label="Back to top">↑</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
 var NS="http://www.w3.org/2000/svg";
@@ -263,8 +424,82 @@ requestAnimationFrame(tick);setTimeout(finish,2500);
 var r=document.documentElement;
 var tm=document.getElementById("tm");function setT(v){r.dataset.theme=v;tm.value=v;try{localStorage.setItem("th",v)}catch(e){}}
 tm.addEventListener("change",function(){setT(tm.value)});
-var sv=matchMedia("(prefers-color-scheme:light)").matches?"light":"dark";try{sv=localStorage.getItem("th")||sv}catch(e){}
-if(!tm.querySelector('option[value="'+sv+'"]'))sv="dark";setT(sv);
+var sv="black";try{sv=localStorage.getItem("th")||sv}catch(e){}
+if(!tm.querySelector('option[value="'+sv+'"]'))sv="black";setT(sv);
+
+/* ===== 3D intro (three.js) ===== */
+var intro=el("intro"),RM=matchMedia("(prefers-reduced-motion:reduce)").matches,raf3=0,run3=true,ansT=0;
+function showAns(){intro.classList.add("ans");setTimeout(function(){intro.classList.add("show")},60)}
+function startText(){clearTimeout(ansT);intro.classList.remove("ans","show");ansT=setTimeout(showAns,RM?50:2800)}
+function closeIntro(){run3=false;cancelAnimationFrame(raf3);clearTimeout(ansT);intro.classList.add("out");document.body.classList.remove("lock");document.body.classList.add("ready");setTimeout(function(){window.scrollTo(0,0)},0)}
+el("enterI").onclick=closeIntro;el("skipI").onclick=closeIntro;
+addEventListener("keydown",function(e){if(!intro.classList.contains("out")&&(e.key==="Enter"||e.key==="Escape"))closeIntro()});
+var rs=0;
+function build3(){
+ var cv=el("cv3");if(!window.THREE)return;
+ var ren;try{ren=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:false,powerPreference:"high-performance"})}catch(e){return}
+ ren.setClearColor(0x000000,1);
+ var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.1,100);cam.position.set(0,0,12);
+ function size(){var w=innerWidth,h=innerHeight;ren.setPixelRatio(Math.min(devicePixelRatio||1,3));ren.setSize(w,h,false);cam.aspect=w/h;cam.position.z=w/h<.8?17:12;cam.updateProjectionMatrix()}
+ size();addEventListener("resize",size);
+ sc.add(new THREE.AmbientLight(0x404858,1.2));
+ var l1=new THREE.PointLight(0xffc531,2.4,60);l1.position.set(-6,5,8);sc.add(l1);
+ var l2=new THREE.PointLight(0x2fe6d6,2.2,60);l2.position.set(7,-4,7);sc.add(l2);
+ var l3=new THREE.DirectionalLight(0xffffff,.8);l3.position.set(0,6,10);sc.add(l3);
+ function gear(n,ro,ri,depth,hole,col){
+  var s=new THREE.Shape(),st=2*Math.PI/n,k=[[-.27,ri],[-.14,ro],[.14,ro],[.27,ri]],first=true;
+  for(var i=0;i<n;i++)for(var j=0;j<4;j++){var a=i*st+k[j][0]*st,x=k[j][1]*Math.cos(a),y=k[j][1]*Math.sin(a);if(first){s.moveTo(x,y);first=false}else s.lineTo(x,y)}
+  s.closePath();var h=new THREE.Path();h.absarc(0,0,hole,0,Math.PI*2,true);s.holes.push(h);
+  var g=new THREE.ExtrudeGeometry(s,{depth:depth,bevelEnabled:true,bevelThickness:.06,bevelSize:.05,bevelSegments:2,curveSegments:24});g.translate(0,0,-depth/2);
+  var m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,metalness:.92,roughness:.28}));
+  var ed=new THREE.LineSegments(new THREE.EdgesGeometry(g,35),new THREE.LineBasicMaterial({color:col===0xffc531?0xfff0b0:0x9ffff6,transparent:true,opacity:.55}));
+  m.add(ed);return m}
+ var grp=new THREE.Group();sc.add(grp);
+ var A=gear(24,2.6,2.25,.9,.7,0xffc531),B=gear(12,1.35,1.0,.9,.38,0x2fe6d6);
+ A.position.x=-1.6;B.position.x=A.position.x+2.43+1.17+.0;B.rotation.z=Math.PI/12;
+ var C=gear(16,1.7,1.4,.7,.45,0xb8c2d6);C.position.set(-1.6,-3.9,-.1);
+ grp.add(A,B);
+ var shaft=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,2.6,32),new THREE.MeshStandardMaterial({color:0xdfe6f2,metalness:.95,roughness:.2}));shaft.rotation.x=Math.PI/2;shaft.position.copy(A.position);grp.add(shaft);
+ var ring=new THREE.Mesh(new THREE.TorusGeometry(4.6,.02,12,160),new THREE.MeshBasicMaterial({color:0x2fe6d6,transparent:true,opacity:.35}));ring.position.copy(A.position);grp.add(ring);
+ var ring2=ring.clone();ring2.scale.set(1.25,1.25,1.25);ring2.material=new THREE.MeshBasicMaterial({color:0xffc531,transparent:true,opacity:.25});grp.add(ring2);
+ var N=1400,pos=new Float32Array(N*3);for(var i=0;i<N;i++){var r=7+Math.random()*16,t=Math.random()*6.283,p=Math.acos(2*Math.random()-1);pos[i*3]=r*Math.sin(p)*Math.cos(t);pos[i*3+1]=r*Math.sin(p)*Math.sin(t);pos[i*3+2]=r*Math.cos(p)-4}
+ var pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pos,3));
+ var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0xcfd8ea,size:.05,transparent:true,opacity:.8,sizeAttenuation:true}));sc.add(pts);
+ var mx=0,my=0,tx=0,ty=0,drag=false,dx=0,dy=0;
+ addEventListener("pointermove",function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ var t0=performance.now();
+ function frame(now){if(!run3)return;raf3=requestAnimationFrame(frame);
+  var t=(now-t0)/1000,sp=RM?0:1,intro1=Math.min(t/2.2,1),e=1-Math.pow(1-intro1,3);
+  var rot=t*.6*sp;A.rotation.z=rot;B.rotation.z=-2*rot+Math.PI/12;
+  grp.scale.setScalar(.35+.65*e);grp.position.y=.2;
+  tx+=(mx*1.1-tx)*.05;ty+=(my*.8-ty)*.05;
+  grp.rotation.y=-.5*(1-e)+tx+Math.sin(t*.3)*.18*sp;grp.rotation.x=ty*.8+.12;
+  ring.rotation.x=t*.2*sp;ring.rotation.y=t*.12*sp;ring2.rotation.z=-t*.1*sp;
+  pts.rotation.y=t*.02*sp;
+  ren.render(sc,cam)}
+ raf3=requestAnimationFrame(frame);
+}
+function playIntro(){startText();if(!run3||!rs){run3=true;rs=1;build3()}}
+el("replayI").onclick=function(){startText()};
+playIntro();
+
+/* ===== extras ===== */
+var prog=el("prog"),upb=el("up");
+function onS(){var h=document.documentElement,m=h.scrollHeight-innerHeight;prog.style.width=(m>0?scrollY/m*100:0)+"%";upb.classList.toggle("on",scrollY>600)}
+addEventListener("scroll",onS,{passive:true});onS();
+upb.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+/* count-up stats */
+var cn=document.querySelectorAll("[data-n]");
+function cnt(n){var to=+n.dataset.n,s=performance.now();(function f(t){var p=Math.min((t-s)/1200,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){cnt(x.target);io.unobserve(x.target)}})},{threshold:.5});cn.forEach(function(n){io.observe(n)})}else cn.forEach(function(n){n.textContent=n.dataset.n});
+/* contact form -> opens email app */
+var cf=el("cf"),fm=el("fm");
+cf.addEventListener("submit",function(e){e.preventDefault();var n=el("cn").value.trim(),m=el("ce").value.trim(),b=el("cm").value.trim();
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)||!b){fm.textContent="Please fill your name, a valid email and a message.";return}
+ var sub=encodeURIComponent(el("ct").value+" - "+n),body=encodeURIComponent(b+"\n\n"+n+"\n"+m);
+ fm.textContent="Opening your email app...";location.href="mailto:mebisho@gmail.com?subject="+sub+"&body="+body});
+el("cp").onclick=function(){var b=this;function ok(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1500)}
+ if(navigator.clipboard)navigator.clipboard.writeText("mebisho@gmail.com").then(ok,function(){});else ok()};
 })();
 </script>
 </body>
