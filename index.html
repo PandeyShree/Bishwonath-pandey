@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biswo Nath Pandey – Mechanical Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Unbounded:wght@600;800;900&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a4cc2;--bg2:#0d5bdf;--ink:#ffffff;--mute:#d3e5ff;--line:#4b8bf0;--acc:#ffd23f;--accink:#08357f;--c2:#35f0e0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6faff;--bg2:#e4f0ff;--ink:#0a2a66;--mute:#3f5f8f;--line:#bcd4f2;--acc:#0b57d0;--accink:#ffffff;--c2:#00a3a3;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6faff;--bg2:#e4f0ff;--ink:#0a2a66;--mute:#3f5f8f;--line:#bcd4f2;--acc:#0b57d0;--accink:#ffffff;--c2:#00a3a3;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0a4cc2;--bg2:#0d5bdf;--ink:#ffffff;--mute:#d3e5ff;--line:#4b8bf0;--acc:#ffd23f;--accink:#08357f;--c2:#35f0e0;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(16px,1.05vw,21px)/1.65 "IBM Plex Sans",system-ui,sans-serif;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;background-attachment:fixed;
+-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 50% at 85% 8%,color-mix(in srgb,var(--c2) 45%,transparent),transparent),radial-gradient(50% 50% at 8% 65%,color-mix(in srgb,var(--acc) 28%,transparent),transparent),var(--bg);opacity:.94;z-index:-1}
+h1,h2,h3{font-family:Archivo,Impact,sans-serif;margin:0;line-height:1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1600px;margin:0 auto;padding:0 clamp(20px,5vw,96px)}
+
+/* preloader */
+#pre{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:all}
+#pre .half{position:absolute;left:0;right:0;height:50.2%;background:var(--bg2);transition:transform 1s cubic-bezier(.77,0,.18,1) .15s}
+#pre .top{top:0;border-bottom:1px solid var(--acc)}#pre .bot{bottom:0}
+#pre.done .top{transform:translateY(-101%)}#pre.done .bot{transform:translateY(101%)}
+#pre .core{position:relative;z-index:2;text-align:center;transition:opacity .35s}
+#pre.done .core{opacity:0}
+#pre svg{width:min(34vw,220px);height:auto;overflow:visible}
+#pre .g{fill:none;stroke:var(--acc);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+#pre .spin{transform-origin:100px 100px;animation:rot 6s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+#pre p{margin:18px 0 0;font:500 14px/1.4 "IBM Plex Sans",sans-serif;color:var(--mute);letter-spacing:.04em}
+#pre b{display:block;font:800 clamp(40px,7vw,72px)/1 Archivo,sans-serif;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#pre.gone{display:none}
+
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{font:800 20px Archivo,sans-serif;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo i{width:30px;height:30px;border:2px solid var(--acc);border-radius:50%;display:grid;place-items:center;font:800 12px Archivo;font-style:normal;color:var(--acc)}
+nav ul{display:flex;gap:clamp(14px,2.4vw,40px);list-style:none;margin:0;padding:0;font-weight:500;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
+#tm{background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer}
+@media(max-width:720px){nav ul{display:none}}
+
+/* hero */
+.hero{min-height:calc(100svh - 64px);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(20px,4vw,80px);padding:clamp(32px,6vw,90px) 0}
+.hero h1{font-family:Unbounded,Archivo,Impact,sans-serif;font-size:clamp(2.5rem,7vw,8.4rem);font-weight:900;letter-spacing:-.04em;line-height:1.02;filter:drop-shadow(0 6px 24px rgba(0,0,0,.25))}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 em{display:block;font-style:normal;background:linear-gradient(100deg,var(--ink) 0%,var(--acc) 55%,var(--c2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(110%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+body.ready .hero h1 em{transform:none}
+.hero h1 span:nth-child(2) em{transition-delay:.12s}.hero h1 span:nth-child(3) em{transition-delay:.24s}
+.role{margin:28px 0 8px;font:600 clamp(1.1rem,1.8vw,2rem)/1.3 Archivo,sans-serif;font-stretch:100%;color:var(--acc)}
+.lede{max-width:52ch;color:var(--mute);margin:0 0 34px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:14px 26px;border-radius:4px;font-weight:500;text-decoration:none;border:1.5px solid var(--acc)}
+.btn.p{background:var(--acc);color:var(--accink)}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+.gears{width:100%;height:auto;max-height:78vh;overflow:visible}
+.gears .gr{fill:none;stroke:var(--ink);stroke-width:2;vector-effect:non-scaling-stroke}
+.gears .ac{stroke:var(--acc);stroke-width:3;filter:drop-shadow(0 0 10px var(--acc))}.gears #gb .gr{stroke:var(--c2);filter:drop-shadow(0 0 8px var(--c2))}
+.gears .dim{stroke:var(--mute);stroke-width:1;stroke-dasharray:6 6;fill:none;vector-effect:non-scaling-stroke}
+.gears text{fill:var(--mute);font:12px "IBM Plex Sans",sans-serif}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.gears{max-width:420px;margin:0 auto}}
+
+/* sections */
+section{padding:clamp(56px,9vw,140px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(2.2rem,5.4vw,5.6rem);font-stretch:112%;font-weight:800;letter-spacing:-.025em;margin-bottom:clamp(28px,4vw,64px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,100px)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.two p{margin:0 0 1.2em;max-width:62ch}
+.tb{border:2px solid var(--ink);background:var(--bg2);font-size:.95rem}
+.tb div{display:grid;grid-template-columns:minmax(110px,.4fr) 1fr;border-bottom:1px solid var(--line)}
+.tb div:last-child{border:0}
+.tb dt,.tb dd{margin:0;padding:12px 16px}.tb dt{color:var(--mute);border-right:1px solid var(--line)}
+.tb{margin:0}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(16px,2vw,32px)}
+.card{border:1.5px solid var(--line);background:var(--bg2);padding:28px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--acc);transform:translateY(-4px)}
+.card svg{width:100%;height:120px;stroke:var(--c2);fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+.card h3{font-size:1.5rem;font-stretch:105%;font-weight:700}
+.card p{margin:0;color:var(--mute)}
+.tag{font-size:.8rem;border:1px solid var(--line);border-radius:20px;padding:2px 12px;align-self:flex-start;color:var(--mute)}
+.edu{border-left:3px solid var(--acc);padding-left:clamp(18px,3vw,40px);max-width:900px}
+.edu h3{font-size:clamp(1.6rem,3vw,3rem);font-stretch:108%;font-weight:750;margin-bottom:10px}
+.edu p{margin:0 0 6px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips span{border:1px solid var(--line);padding:6px 14px;border-radius:4px;background:var(--bg2);font-size:.92rem}
+.contact h2{font-size:clamp(2.6rem,8vw,9rem);max-width:14ch}
+.mail{font:700 clamp(1.3rem,3.2vw,3.4rem)/1.2 Archivo,sans-serif;color:var(--acc);word-break:break-all}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.mq{overflow:hidden;border-block:1px solid var(--line);background:var(--acc);color:var(--accink);padding:14px 0;white-space:nowrap}.mq div{display:inline-block;animation:mq 34s linear infinite;font:800 1.15rem Unbounded,sans-serif}.mq span{margin:0 26px}@keyframes mq{to{transform:translateX(-50%)}}
+.mo{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(16px,2vw,32px)}@media(max-width:860px){.mo{grid-template-columns:1fr}}
+.mo svg{width:100%;height:auto;background:var(--bg2);border:1.5px solid var(--line)}.mo .l{fill:none;stroke:var(--ink);stroke-width:2;vector-effect:non-scaling-stroke}.mo .a{stroke:var(--acc);stroke-width:4}.mo .c{stroke:var(--c2)}.mo .f{fill:var(--acc);stroke:none}.mo .f2{fill:var(--c2);fill-opacity:.8}.mo text{fill:var(--mute);font:13px "IBM Plex Sans",sans-serif}.cap{color:var(--mute);margin:22px 0 0;max-width:70ch}
+@media(min-width:2400px){body{font-size:24px}.wrap{max-width:2200px}}
+:root[data-theme="midnight"]{--bg:#060d1f;--bg2:#0e1c3d;--ink:#eaf1ff;--mute:#a3b7da;--line:#27437f;--acc:#ff9f1c;--accink:#1b1200;--c2:#4cc9f0;color-scheme:dark}
+:root[data-theme="sunrise"]{--bg:#d1411e;--bg2:#e85a2e;--ink:#ffffff;--mute:#ffe6da;--line:#ff9d78;--acc:#ffe66d;--accink:#5a1a05;--c2:#fff1b8;color-scheme:dark}
+:root[data-theme="forest"]{--bg:#0b6b4a;--bg2:#10825b;--ink:#ffffff;--mute:#d6f6e8;--line:#4fc999;--acc:#ffe14d;--accink:#05382a;--c2:#8bffd0;color-scheme:dark}
+:root[data-theme="violet"]{--bg:#4a1fb8;--bg2:#5e31d8;--ink:#ffffff;--mute:#e4d9ff;--line:#9370f2;--acc:#ffd23f;--accink:#25086f;--c2:#ff7ad9;color-scheme:dark}
+header{background:linear-gradient(90deg,color-mix(in srgb,var(--bg2) 94%,transparent),color-mix(in srgb,var(--bg) 82%,transparent));border-bottom:2px solid var(--acc);box-shadow:0 10px 30px rgba(0,0,0,.22)}
+.ln{font:800 15px Unbounded,sans-serif;background:linear-gradient(100deg,var(--ink),var(--acc) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{gap:12px}
+nav ul a{display:block;padding:9px 20px;border-radius:999px;color:var(--ink);font-weight:500;background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.05));border:1px solid var(--line);box-shadow:0 4px 0 rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .15s,box-shadow .15s,background .15s}
+nav ul a:hover{background:var(--acc);color:var(--accink);transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+#tm{background:var(--bg2);font-weight:500}#tm option{color:#111;background:#fff}
+.gw{position:relative;transform-style:preserve-3d;transition:transform .2s ease-out;will-change:transform}
+.badge{position:absolute;top:0;right:0;width:44%;z-index:2;padding:16px 18px;border-radius:14px;background:linear-gradient(145deg,color-mix(in srgb,var(--acc) 85%,#fff),var(--acc));color:var(--accink);box-shadow:0 12px 0 -5px rgba(0,0,0,.25),0 24px 50px rgba(0,0,0,.35);transform:translateZ(60px) rotate(2deg)}
+.badge b{display:block;font:900 clamp(2.6rem,5vw,5rem)/1 Unbounded,sans-serif}.badge span{display:block;font-weight:500;font-size:.95rem;line-height:1.3}
+.cubewrap{perspective:900px;display:grid;place-items:center;height:280px;margin-top:24px}
+.cube{width:140px;height:140px;position:relative;transform-style:preserve-3d;animation:cb 20s linear infinite}
+.cube div{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:700 13px Unbounded,sans-serif;border:2px solid var(--acc);background:color-mix(in srgb,var(--bg2) 82%,transparent);color:var(--ink);box-shadow:inset 0 0 30px color-mix(in srgb,var(--c2) 45%,transparent)}
+.cube .a1{transform:translateZ(70px)}.cube .a2{transform:rotateY(90deg) translateZ(70px)}.cube .a3{transform:rotateY(180deg) translateZ(70px)}.cube .a4{transform:rotateY(-90deg) translateZ(70px)}.cube .a5{transform:rotateX(90deg) translateZ(70px)}.cube .a6{transform:rotateX(-90deg) translateZ(70px)}
+@keyframes cb{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(340deg) rotateY(360deg)}}
+.card{transform-style:preserve-3d;box-shadow:0 18px 0 -10px rgba(0,0,0,.22),0 26px 40px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div id="pre" aria-hidden="true">
+  <div class="half top"></div><div class="half bot"></div>
+  <div class="core">
+    <svg viewBox="0 0 200 200"><path id="pg" class="g spin" pathLength="1" d=""/><circle class="g" pathLength="1" cx="100" cy="100" r="22"/></svg>
+    <b id="pc">0</b>
+    <p>Machining the portfolio, tolerance ±0.01 mm</p>
+  </div>
+</div>
+
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top"><i>BP</i><span class="ln">Biswo Nath Pandey</span></a>
+  <ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+  <select id="tm" aria-label="Choose theme"><option value="dark">Cobalt</option><option value="light">Daylight</option><option value="midnight">Midnight</option><option value="sunrise">Sunrise</option><option value="forest">Forest</option><option value="violet">Violet</option></select>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1 aria-label="Biswo Nath Pandey"><span><em>Biswo</em></span><span><em>Nath</em></span><span><em>Pandey</em></span></h1>
+    <p class="role">Mechanical Engineer, Anna University</p>
+    <p class="lede">Mechanical Engineer with 12 years of experience across design, manufacturing and maintenance. Strong ground-level knowledge of how equipment is built, run and kept reliable on the shop floor.</p>
+    <div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="gw"><div class="badge"><b>12</b><span>years of experience in the mechanical field</span></div><svg class="gears" viewBox="0 0 600 600" role="img" aria-label="Two meshing gears that turn as you scroll">
+    <circle class="dim" cx="230" cy="300" r="160"/><circle class="dim" cx="470" cy="300" r="80"/>
+    <line class="dim" x1="40" y1="300" x2="580" y2="300"/>
+    <g id="ga"><path id="gaP" class="gr ac"/><circle class="gr" r="40" cx="230" cy="300"/><circle class="gr" r="110" cx="230" cy="300"/><path class="gr" d="M230 190v-0M230 260v-150M230 340v150M190 300h-150M270 300h150" opacity=".0"/><g id="gaS"></g></g>
+    <g id="gb"><path id="gbP" class="gr"/><circle class="gr" r="22" cx="470" cy="300"/><circle class="gr" r="8" cx="470" cy="300"/></g>
+    <text x="230" y="505">Ø320 pitch · 24 teeth</text><text x="420" y="410">Ø160 · 12 teeth</text><text x="40" y="290">Ratio 2:1</text>
+  </svg></div>
+</div>
+
+<div class="mq" role="img" aria-label="Biswo Nath Pandey, Mechanical Engineer with 12 years of experience and ground-level knowledge"><div id="mqi"></div></div>
+<section id="about"><div class="wrap two">
+  <div><h2>I turn load paths into working parts.</h2><div class="cubewrap" role="img" aria-label="Rotating cube of core practice areas"><div class="cube"><div class="a1">Design</div><div class="a2">Analysis</div><div class="a3">Machining</div><div class="a4">Maintenance</div><div class="a5">Quality</div><div class="a6">Safety</div></div></div></div>
+  <div>
+    <p>I am a mechanical engineer trained at Anna University, one of India’s leading technical universities. My work sits where design, analysis and manufacturing meet: modelling a part in CAD, testing it with simulation, then asking how it will actually be made.</p>
+    <p>I like problems with clear constraints, such as weight, cost, stiffness, heat and tolerance, and I document my decisions so another engineer can follow them.</p>
+    <dl class="tb">
+      <div><dt>Name</dt><dd>Biswo Nath Pandey</dd></div>
+      <div><dt>Discipline</dt><dd>Mechanical Engineering</dd></div>
+      <div><dt>University</dt><dd>Anna University</dd></div>
+      <div><dt>Focus</dt><dd>Design, FEA, manufacturing</dd></div>
+      <div><dt>Experience</dt><dd>12 years, mechanical field</dd></div>
+      <div><dt>Status</dt><dd>Open to new roles</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section id="motion"><div class="wrap">
+  <h2>Engineering in motion</h2>
+  <div class="mo">
+    <svg viewBox="0 0 520 300" role="img" aria-label="Animated piston and crankshaft"><rect class="l c" x="180" y="112" width="310" height="76"/><circle class="l" cx="110" cy="150" r="45" stroke-dasharray="5 5"/><circle class="l" cx="110" cy="150" r="78"/><line id="cr" class="l a" x1="110" y1="150"/><line id="rd" class="l c" style="stroke-width:5"/><rect id="pt" class="l f2" y="122" width="46" height="56"/><circle id="jb" class="f" r="8"/><circle id="jp" class="f" cy="150" r="6"/><circle class="f" cx="110" cy="150" r="11"/><text x="24" y="282">Slider-crank mechanism</text></svg>
+    <svg viewBox="0 0 300 300" role="img" aria-label="Rotating ball bearing"><circle class="l c" cx="150" cy="150" r="125"/><circle class="l" cx="150" cy="150" r="50"/><circle class="l" cx="150" cy="150" r="20"/><g id="bl"><circle class="l" cx="150" cy="150" r="88" stroke-dasharray="4 6"/></g><text x="24" y="282">Ball bearing</text></svg>
+  </div>
+  <p class="cap">A slider-crank mechanism sits at the heart of every piston engine, and a ball bearing carries almost every shaft. Both are drawn live in code, so they stay sharp on any screen.</p>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="proj">
+    <article class="card"><svg viewBox="0 0 200 120"><rect x="20" y="40" width="160" height="40"/><circle cx="50" cy="60" r="10"/><circle cx="150" cy="60" r="10"/><path d="M20 100h160M20 95v10M180 95v10"/></svg><span class="tag">Design</span><h3>Parametric gearbox housing</h3><p>A CAD model driven by shaft spacing and bearing size, so a new ratio updates the whole assembly.</p></article>
+    <article class="card"><svg viewBox="0 0 200 120"><path d="M10 100C50 100 60 30 100 30S150 100 190 100"/><path d="M10 100h180" stroke-dasharray="5 5"/></svg><span class="tag">Analysis</span><h3>Bracket stress and weight study</h3><p>Finite element analysis to remove material where stress is low while keeping the safety factor.</p></article>
+    <article class="card"><svg viewBox="0 0 200 120"><circle cx="100" cy="60" r="40"/><circle cx="100" cy="60" r="14"/><path d="M100 10v20M100 90v20M50 60H30M170 60h-20"/></svg><span class="tag">Manufacturing</span><h3>CNC machined shaft coupling</h3><p>A turned and milled part with a process plan, tolerances and an inspection sheet.</p></article>
+    <article class="card"><svg viewBox="0 0 200 120"><path d="M20 90V30l40 20 40-20 40 20 40-20v60z"/></svg><span class="tag">Thermal</span><h3>Heat exchanger performance model</h3><p>A calculation of heat transfer and pressure drop to compare fin layouts.</p></article>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education and tools</h2>
+  <div class="edu">
+    <h3>B.E. Mechanical Engineering</h3>
+    <p>Anna University, Tamil Nadu, India</p>
+    <p>Coursework covers thermodynamics, machine design, fluid mechanics, heat transfer, manufacturing processes and materials.</p>
+    <div class="chips"><span>SolidWorks</span><span>AutoCAD</span><span>CATIA</span><span>ANSYS</span><span>GD&amp;T</span><span>CNC basics</span><span>3D printing</span><span>MATLAB</span><span>Technical drawing</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Have a part to design? Let’s talk.</h2>
+  <a class="mail" href="mailto:biswonath@example.com">biswonath@example.com</a>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Biswo Nath Pandey</span><span>Mechanical Engineer · Anna University</span></div></footer>
+
+<script>
+(function(){
+var NS="http://www.w3.org/2000/svg";
+function gear(n,cx,cy,ro,ri){var d="",s=2*Math.PI/n,k=[[-.27,ri],[-.14,ro],[.14,ro],[.27,ri]];
+for(var i=0;i<n;i++){for(var j=0;j<4;j++){var a=i*s+k[j][0]*s,x=cx+k[j][1]*Math.cos(a),y=cy+k[j][1]*Math.sin(a);d+=(i+j?"L":"M")+x.toFixed(2)+" "+y.toFixed(2)}}
+return d+"Z"}
+document.getElementById("pg").setAttribute("d",gear(16,100,100,82,68));
+document.getElementById("gaP").setAttribute("d",gear(24,230,300,172,148));
+document.getElementById("gbP").setAttribute("d",gear(12,470,300,92,68));
+var sp=document.getElementById("gaS");
+for(var i=0;i<6;i++){var l=document.createElementNS(NS,"line"),a=i*Math.PI/3;
+l.setAttribute("x1",230+40*Math.cos(a));l.setAttribute("y1",300+40*Math.sin(a));l.setAttribute("x2",230+110*Math.cos(a));l.setAttribute("y2",300+110*Math.sin(a));l.setAttribute("class","gr");sp.appendChild(l)}
+var el=function(i){return document.getElementById(i)},crk=el("cr"),rod=el("rd"),pis=el("pt"),jb=el("jb"),jp=el("jp"),bl=el("bl");
+for(var q=0;q<8;q++){var c=document.createElementNS(NS,"circle"),b=q*Math.PI/4;c.setAttribute("cx",150+88*Math.cos(b));c.setAttribute("cy",150+88*Math.sin(b));c.setAttribute("r",16);c.setAttribute("class","f");bl.appendChild(c)}
+function mech(){var t=performance.now()/650,r=45,L=150,bx=110+r*Math.cos(t),by=150+r*Math.sin(t),px=110+r*Math.cos(t)+Math.sqrt(L*L-r*r*Math.sin(t)*Math.sin(t));
+crk.setAttribute("x2",bx);crk.setAttribute("y2",by);rod.setAttribute("x1",bx);rod.setAttribute("y1",by);rod.setAttribute("x2",px);rod.setAttribute("y2",150);pis.setAttribute("x",px-23);jb.setAttribute("cx",bx);jb.setAttribute("cy",by);jp.setAttribute("cx",px);bl.setAttribute("transform","rotate("+(t*40)+" 150 150)")}
+var ga=document.getElementById("ga"),gb=document.getElementById("gb"),off=180/12;
+function turn(){var t=(window.scrollY||0)/5+performance.now()/90;
+ga.setAttribute("transform","rotate("+t+" 230 300)");gb.setAttribute("transform","rotate("+(-2*t+off)+" 470 300)")}
+function loop(){turn();mech();requestAnimationFrame(loop)}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)loop();else{turn();mech()}
+
+var seg="",u="<span>Biswo Nath Pandey</span>✦<span>Mechanical Engineer</span>✦<span>12 years of experience</span>✦<span>Ground-level knowledge</span>✦";for(var z=0;z<8;z++)seg+=u;el("mqi").innerHTML=seg;
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+var hero=document.querySelector(".hero"),gw=document.querySelector(".gw");
+hero.addEventListener("pointermove",function(e){var b=hero.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;gw.style.transform="perspective(1100px) rotateY("+x*16+"deg) rotateX("+(-y*12)+"deg)"});
+hero.addEventListener("pointerleave",function(){gw.style.transform=""});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.transform="perspective(800px) rotateY("+x*14+"deg) rotateX("+(-y*14)+"deg) translateY(-4px)"});c.addEventListener("pointerleave",function(){c.style.transform=""})})}
+/* opening sequence */
+var pre=document.getElementById("pre"),pc=document.getElementById("pc"),t0=performance.now(),T=2300;
+function tick(now){var p=Math.min((now-t0)/T,1),e=1-Math.pow(1-p,3);pc.textContent=Math.round(e*100);
+if(p<1)requestAnimationFrame(tick);else finish()}
+var fin=false;function finish(){if(fin)return;fin=true;pc.textContent="100";pre.classList.add("done");document.body.classList.add("ready");setTimeout(function(){pre.classList.add("gone")},1300)}
+requestAnimationFrame(tick);setTimeout(finish,4000);
+
+/* theme */
+var r=document.documentElement;
+var tm=document.getElementById("tm");function setT(v){r.dataset.theme=v;tm.value=v;try{localStorage.setItem("th",v)}catch(e){}}
+tm.addEventListener("change",function(){setT(tm.value)});
+var sv="dark";try{sv=localStorage.getItem("th")||"dark"}catch(e){}setT(sv);
+})();
+</script>
+</body>
+</html>
